@@ -1,0 +1,10 @@
+python-nmap>=0.7.1
+requests>=2.32.0
+pydantic>=2.0.0
+ollama>=0.6.0
+rich>=13.0.0
+paramiko>=3.0.0
+
+# Opcionais — instalados se os serviços correspondentes existirem no ambiente
+pymysql>=1.1.0          # Teste de credenciais MySQL (porta 3306)
+psycopg2-binary>=2.9.0  # Teste de credenciais PostgreSQL (porta 5432)
